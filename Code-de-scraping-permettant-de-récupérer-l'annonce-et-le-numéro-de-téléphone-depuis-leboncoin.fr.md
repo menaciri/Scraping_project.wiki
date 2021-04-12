@@ -1,4 +1,4 @@
-import requests
+`import requests
 from bs4 import BeautifulSoup
 import json
 import re
@@ -322,4 +322,5 @@ for i in range(1, 10):
             except socket.gaierror:
                 print('ignoring failed link+p get lookup')
     except socket.gaierror:
-        print('ignoring failed link+p post lookup')`
+        print('ignoring failed link+p post lookup')
+`
